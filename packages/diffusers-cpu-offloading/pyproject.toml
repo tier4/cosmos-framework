@@ -20,7 +20,7 @@ dependencies = [
     "imageio>=2.37.4",
     "imageio-ffmpeg>=0.6.0",
     # Cosmos Guardrail 0.3.1 reads NLTK data through Hugging Face cache symlinks.
-    "nltk==3.10.2",
+    "nltk==3.10.4",
     "opencv-python>=4.10.0.84",
     "sentencepiece>=0.1.91,!=0.1.92",
     "torch>=2.7",
